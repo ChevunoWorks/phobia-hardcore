@@ -1,5 +1,15 @@
 # Changelog — Phobia Hardcore
 
+## [1.0.2] - 2026-12-30
+### Added & Improved
+- **Phobia Hardcore Core v4.3.0:**
+  - **Hardcore Anti-Cheat Teleport Guard:** Blocks `/tpa`, `/tpaccept`, `/tpahere`, `/tpaall`, `/tpask`, `/back` (and non-OP/Survival `/tp`) while knocked out, dead, or in Spectator mode, plus enforces a **4-minute Post-Death Cooldown** after losing a life.
+  - **Stream-Safe Isolated Regional Horror (`5x` rarer):** Per-player approximate city/comuna + **guaranteed-FAKE regional IP** sign (`A.B.rand.rand != realIP`) so the psychological scare stays intense while **never leaking real IPs on live streams** (toggleable in `config/phobia_hardcore_core.json`).
+- **Boss-Clean Circular Option B Minimap & Disabled Map-TP:**
+  - Removed overlapping boss nametag banners on the circular minimap (`alwaysDisplayNametags: false`, `names: 0.0` on `Jefes (Phobia)`) so `1.25x` boss icons stay crystal-clear without covering the golden player arrow.
+  - Disabled Xaero World Map teleport (`map_teleport_allowed = false`) to reinforce fair Hardcore progression.
+- **Borderless Fullscreen Consistency & ARR License:** Restored `fullscreen:true` (`Cubes Without Borders` borderless mode) across all editions and switched project licensing to **All Rights Reserved (`ARR`)** with an explicit **Streamer & YouTuber Friendly** clause.
+
 ## [1.0.1] - 2026-12-30
 ### Added & Improved
 - **Phobia Hardcore Core v4.2.0:**
