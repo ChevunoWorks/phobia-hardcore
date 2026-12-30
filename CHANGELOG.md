@@ -1,5 +1,16 @@
 # Changelog — Phobia Hardcore
 
+## [1.0.1] - 2026-12-30
+### Added & Improved
+- **Phobia Hardcore Core v4.2.0:**
+  - **Guaranteed Large-Continent Spawn Finder:** Native 6,400-block golden-spiral search with 200x200 + 320x320 anti-small-island verification so new Singleplayer and Server worlds always start on a genuine large continent (zero oceans, zero tiny islands).
+  - **Isolated Per-Player Cosmic Horror Guard:** Fixes server-side camera triggers so the scare is 10x rarer (45-minute cooldown + 15-minute grace) and only affects the specific rolled player while in-world; blocks `ip-api` host IP leaks and suppresses the obsolete red IP warning screen.
+  - **Removed 2D Screen Spiders:** Removed crawling 2D screen/menu spiders (`ArachnophobiaOverlay`) while keeping all 3D world spiders intact.
+- **Full Animations Restored (`options.txt`):** Enabled built-in `holdmyitems:pack_test`, `soulsweapons:enhanced_gow`, and `soulsweapons:fresh_animations_compat` resource packs so 1st-person tool/weapon/hand animations work out of the box.
+- **Redesigned Option B Circular Minimap (Zero Purple Dots):** Custom Obsidian + Antique Gold + Crimson circular Xaero frame, Gold `N` / Crimson `S-E-O` compass, Gold player arrow, Bosses radar category, 1:1 proportional `64x64` pixel-art icons for Boats, SmallShips, Aircraft, Minecarts, Golden Loot Pouches (`minecraft:item`), End Crystals & TNT, and hidden XP/arrow/clutter entities.
+- **Complete Singleplayer & Cross-Play Parity:** Added Modrinth CDN worldgen & QoL mods (`Tectonic`, `Explorify`, `Structory`, `YUNG's`, `Graves`, `RightClickHarvest`, `Sit!`, `Clumps`, `SpawnAnimations`, `ServerSideHorror`, `True Ending`, etc.) and removed `ArachnoMod` for 100% cross-platform parity.
+- **Clean Configs:** Fixed `sanity_renewed` `negative_multiplier` warning (`1.401298464324817E-45`) and set `cosmichorror.json` `paceChosen: true`.
+
 ## [1.0.0] - 2026-12-29 (Public Launch — Engine V15.0)
 ### Highlights
 - Initial public release of **Phobia Hardcore (Full & Lite)** powered by **Phobia Hardcore Core 4.1.0** on Fabric `1.21.1` (Loader `0.20.1`).
